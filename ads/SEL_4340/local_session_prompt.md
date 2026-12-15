@@ -12,7 +12,7 @@ I'm editing ad **SEL_4340 "Harlan's Bowl"**, a ~10-minute VSL about a widow, Lor
 4. Go through the script line by line and match B-roll from BROLLS BANK to each beat, following these rules:
    - **Organic, real footage only.** No AI B-roll. AI is only for the talking head and the "memory" photos.
    - **One consistent Golden Retriever for Hattie** wherever possible: pick the dog with the most usable footage, then reuse it.
-   - **Each clip 1–3 s, always under 3 s.** Give exact in/out times. Exceptions are only the holds listed in section 3 of the guide.
+   - **Each video clip 1–3 s, always under 3 s.** Give exact in/out times. AI memory photos may run 3–4 s (never over 4 s). Other exceptions are only the holds listed in section 3 of the guide.
    - **No burned-in text or captions in a clip.** If a clip has text, say how to crop or punch in to remove it. Flag any visible logos to blur.
    - **The vet is never on screen** (no scrubs or white coats). **No product before the word "Selene."** **The 3 garage fountains must be unbranded.**
 5. Give me:

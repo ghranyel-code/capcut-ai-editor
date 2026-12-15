@@ -27,7 +27,7 @@
 | Layer | What | How it looks | Share of screen time (target) |
 |---|---|---|---|
 | **A. AI UGC talking head** | Loretta, 71, at home (kitchen table or living room), phone selfie or propped phone | Handheld or propped vertical phone, natural window light, a bit messy home, no ring-light polish. She moves: leans in, looks away when it hurts, wipes an eye, adjusts her glasses or robe. | ~35–40%, mostly in the hook, the emotional peaks and the CTA |
-| **B. "Memory" photos (AI)** | Anything in the past: Harlan, their marriage, the bowl ritual, his last morning, the brochure | Realistic **old snapshot / phone-photo look**: warm, slightly faded, imperfect framing, sometimes printed photos on a table or in a frame. Slow push-in or pan (Ken Burns). | ~15% |
+| **B. "Memory" photos (AI)** | Anything in the past: Harlan, their marriage, the bowl ritual, his last morning, the brochure | Realistic **old snapshot / phone-photo look**: warm, slightly faded, imperfect framing, sometimes printed photos on a table or in a frame. Slow push-in or pan (Ken Burns), **3–4 s each**. | ~15% |
 | **C. Organic "ugly" B-roll** | Golden Retriever life, bowls, kitchen floor, toilet drinking, parking lot, garage shelf, Lorna's dogs, the product | Real phone footage from TikTok/IG/YT/FB or BROLLS BANK. Imperfect, handheld, ordinary homes. **No AI B-roll.** | ~45–50% |
 | D. Graphics | Amazon screenshots, prices, the 3 things list, Day 1/2/3, "may", the biofilm drawing, reviews | Simple and flat. Hand-drawn style for biofilm. Real review screenshots. | as needed |
 
@@ -39,7 +39,7 @@
 - **Each clip is 1–3 s, always under 3 s.** In a slow VSL, keep the cutting rhythm by changing angle or clip every 1–3 s, not by speeding up. Exceptions the doc itself asks for:
   - **Deliberate silence holds:** 1 full second after "And he never got up" and after "It was slick" (hold the frame, no music).
   - **Day 3 in the dark bedroom:** near-black or very dark shot with only the drinking sound. This can run longer as one still moment.
-  - Memory photos with a slow push-in may run 3–4 s if needed. **Your call:** say if you want these capped at 3 s too.
+  - **Memory photos (AI stills) with a slow push-in or pan run 3–4 s** (approved). Never over 4 s; video B-roll stays at 1–3 s.
 
 ## 4. Captions
 - **Big and clear** (doc), because the audience is women aged 60–78. About **twice the size** of the SEL_2834 captions: roughly 6–7% of frame height, 2–4 words per line, max 2 lines.
