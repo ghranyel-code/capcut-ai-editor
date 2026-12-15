@@ -1,6 +1,6 @@
 # Prompt for a Claude Code session on Ghostring (reads BROLLS BANK directly)
 
-Start a Claude Code session in the Claude desktop app **on your PC** (not a cloud environment), with the folder `D:\SIR LANZ`. Paste everything below the line as the first message.
+Start a Claude Code session in the Claude desktop app **on your PC** (not a cloud environment), with the folder `E:\SIR LANZ`. Paste everything below the line as the first message.
 
 ---
 
@@ -8,7 +8,7 @@ I'm editing ad **SEL_4340 "Harlan's Bowl"**, a ~10-minute VSL about a widow, Lor
 
 1. Read `capcut-ai-editor/ads/SEL_4340/style_guide.md` in full. It is the editing brief. Follow it, especially sections 2, 3, 8 and 9.
 2. The script is in the Google Doc "SEL_4340" (ID `1FU2f3F6aX-NVISe6EYKCsTGZ7tCGbtCzIsINFX4RoUg`). If you can't open it, tell me and I'll paste it.
-3. Scan `D:\SIR LANZ\BROLLS BANK` (all subfolders). For each video file, get its duration and look at a few frames (use ffmpeg if it's installed; if not, tell me what to install) so you know what's in it. Only read files; don't move, rename or delete anything.
+3. Scan `E:\SIR LANZ\BROLLS BANK` (all subfolders). For each video file, get its duration and look at a few frames (use ffmpeg if it's installed; if not, tell me what to install) so you know what's in it. Only read files; don't move, rename or delete anything.
 4. Go through the script line by line and match B-roll from BROLLS BANK to each beat, following these rules:
    - **Organic, real footage only.** No AI B-roll. AI is only for the talking head and the "memory" photos.
    - **One consistent Golden Retriever for Hattie** wherever possible: pick the dog with the most usable footage, then reuse it.

@@ -129,4 +129,4 @@ So: **full on the hook, thin on the story, full on the problem, thin on the solu
 - **Organic B-roll:** real clips as posted on YouTube, YouTube Shorts, TikTok, Instagram or Facebook.
 - **No burned-in text or captions.** If a clip has text, crop it out (punch-in or reframe the 9:16 crop).
 - **Dynamic:** every clip **1–3 s, never 3 s or more**, then cut to another clip. A long beat becomes 2–3 different clips.
-- **Where to look:** the BROLLS BANK folder first (`D:\SIR LANZ\BROLLS BANK`), then online. Scientific or CGI shots get listed for the user to generate.
+- **Where to look:** the BROLLS BANK folder first (`E:\SIR LANZ\BROLLS BANK`), then online. Scientific or CGI shots get listed for the user to generate.
